@@ -1,8 +1,8 @@
 <div align="center">
 
-# 自然写 · 中文去 AI 味
+# 自然写 · 中文去AI味 / 去AIGC 工具
 
-**把 AI 写的中文，改得像人写的。**
+**把 AI 写的中文，改得像人写的。** 小说、公众号、论文写作去除 AI 痕迹，朱雀检测显示人工特征。
 命令行工具 + MCP 插件 + JavaScript SDK，一个包搞定。
 
 [在线使用](https://zrx.plannote.cn/?from=github) · [获取 API Key](https://zrx.plannote.cn/account.html?from=github#keys) · [接口文档](https://zrx.plannote.cn/api.html) · [English](#english)
@@ -26,7 +26,18 @@ ChatGPT、DeepSeek、豆包写出来的稿子，一眼就能看出是 AI：句�
 - 🤖 **用 Claude、Cursor、Codex 写作的人**：装上 MCP 插件，在对话里直接说“去一下 AI 味”
 - 🛠 **开发者**：把去 AI 味接进你自己的写作工具、发文流水线或 SaaS
 
-<p align="center"><img src="docs/site.png" width="760" alt="自然写网页版"></p>
+<p align="center"><img src="docs/site.png" width="760" alt="自然写网页版：中文去AI味、去AIGC在线工具"></p>
+
+## 适用场景
+
+| 场景 | 解决什么问题 |
+| --- | --- |
+| **小说去AI味** | AI 辅助写的网文、短篇小说，对话和叙述一股模板腔。改写后句式有长有短，读起来像作者自己写的 |
+| **公众号文章去AI味** | 公众号、头条、小红书的稿子被平台判成 AI 内容、限流。改写后去除 AI 痕迹，保留原文观点和数据 |
+| **论文写作降AIGC率** | 论文、报告、作业里 AI 生成的段落，AIGC 检测率高。改写后降低 AI 率，专业术语、数字、引用保持不变 |
+| **朱雀检测 / AI 检测** | 腾讯朱雀等 AI 检测显示“AI 特征”。改写后用户实测朱雀检测显示“人工特征显著”、100%人工（结果因文本而异） |
+
+一句话：**去AI味、去AIGC、降AI率、降AIGC、去除AI痕迹、提高人工特征**，都是它要做的事。
 
 ## 效果
 
