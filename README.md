@@ -5,7 +5,7 @@
 **把 AI 写的中文，改得像人写的。** 小说、公众号、论文写作去除 AI 痕迹，朱雀检测显示人工特征。
 去AI味 Skill + 命令行工具 + MCP 插件 + JavaScript SDK，一个仓库搞定。
 
-[在线使用](https://zrx.plannote.cn/?from=github) · [获取 API Key](https://zrx.plannote.cn/account.html?from=github#keys) · [接口文档](https://zrx.plannote.cn/api.html) · [English](#english)
+[在线使用](https://zrx.plannote.cn/?from=github) · [获取 API Key](https://zrx.plannote.cn/account.html?from=github#apikey) · [接口文档](https://zrx.plannote.cn/api.html) · [English](#english)
 
 [![npm](https://img.shields.io/npm/v/ziranxie?color=1f7a63)](https://www.npmjs.com/package/ziranxie)
 ![node](https://img.shields.io/badge/node-%3E%3D18-1f7a63)
@@ -241,7 +241,7 @@ console.log(quota.remaining)   // 剩余字数
 
 ## 价格
 
-按输入字数计费，**网站、命令行、MCP、API 共用同一份额度**。有字数包，也有包月（每天固定字数）。注册即送免费试用额度，用完后在[套餐与账户](https://zrx.plannote.cn/account.html?from=github#plans)购买。
+按输入字数计费，**网站、命令行、MCP、API 共用同一份额度**。有字数包，也有包月（每天固定字数）。注册即送免费试用额度，用完后在[套餐与账户](https://zrx.plannote.cn/account.html?from=github#buy)购买。
 
 ## 常见问题
 

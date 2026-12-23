@@ -5,8 +5,8 @@ import {randomUUID} from 'node:crypto'
 export const SITE = 'https://zrx.plannote.cn'
 export const LINKS = {
 	signup: `${SITE}/?from=github`,
-	keys: `${SITE}/account.html?from=github#keys`,
-	pricing: `${SITE}/account.html?from=github#plans`,
+	keys: `${SITE}/account.html?from=github#apikey`,
+	pricing: `${SITE}/account.html?from=github#buy`,
 	docs: `${SITE}/api.html`,
 }
 export const VERSION = '0.1.0'
