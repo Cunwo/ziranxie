@@ -1,0 +1,55 @@
+{
+  "name": "ziranxie",
+  "version": "0.1.0",
+  "description": "中文文本去 AI 味：命令行工具 + MCP 插件 + SDK。把 AI 写的中文改得更像人写的，保留原意、数字和事实。Humanize AI-generated Chinese text.",
+  "type": "module",
+  "main": "./src/client.mjs",
+  "types": "./src/client.d.mts",
+  "exports": {
+    ".": {
+      "types": "./src/client.d.mts",
+      "default": "./src/client.mjs"
+    },
+    "./mcp": "./src/mcp.mjs"
+  },
+  "bin": {
+    "ziranxie": "bin/ziranxie.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\""
+  },
+  "keywords": [
+    "去AI味",
+    "降AI率",
+    "AIGC",
+    "AI检测",
+    "humanizer",
+    "ai-humanizer",
+    "chinese",
+    "mcp",
+    "mcp-server",
+    "claude",
+    "cursor",
+    "rewrite",
+    "公众号",
+    "自然写"
+  ],
+  "homepage": "https://zrx.plannote.cn/?from=npm",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Cunwo/ziranxie.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Cunwo/ziranxie/issues"
+  },
+  "license": "MIT"
+}
