@@ -1,0 +1,10 @@
+{
+  "name": "qu-ai-wei",
+  "version": "0.1.0",
+  "description": "中文去AI味 / 去AIGC / 降AI率：小说、公众号、论文写作去除AI痕迹。Skill 规则改写 + 自然写 MCP 一键改写整篇。",
+  "author": {"name": "自然写", "url": "https://zrx.plannote.cn/?from=plugin"},
+  "homepage": "https://github.com/Cunwo/ziranxie",
+  "repository": "https://github.com/Cunwo/ziranxie",
+  "license": "MIT",
+  "keywords": ["去AI味", "去AIGC", "降AI率", "朱雀检测", "humanizer", "chinese", "writing"]
+}

@@ -3,7 +3,7 @@
 # 自然写 · 中文去AI味 / 去AIGC 工具
 
 **把 AI 写的中文，改得像人写的。** 小说、公众号、论文写作去除 AI 痕迹，朱雀检测显示人工特征。
-命令行工具 + MCP 插件 + JavaScript SDK，一个包搞定。
+去AI味 Skill + 命令行工具 + MCP 插件 + JavaScript SDK，一个仓库搞定。
 
 [在线使用](https://zrx.plannote.cn/?from=github) · [获取 API Key](https://zrx.plannote.cn/account.html?from=github#keys) · [接口文档](https://zrx.plannote.cn/api.html) · [English](#english)
 
@@ -61,6 +61,37 @@ ChatGPT、DeepSeek、豆包写出来的稿子，一眼就能看出是 AI：句�
 <p align="center"><img src="docs/zhuque-result.png" width="260" alt="朱雀 AI 检测结果：人工特征 100%"></p>
 
 > 检测结果因文本而异，自然写不保证任何检测工具的判定。改写后请自己通读校对。
+
+## 去AI味 Skill：Claude Code / Codex 直接用
+
+仓库里带了一个 **去AI味 Skill**（[`skills/qu-ai-wei`](skills/qu-ai-wei/SKILL.md)），整理了中文 AI 味的常见写法和改法：套话开头、首先其次最后、排比三连、空泛拔高、万能结尾，以及小说、公众号、论文各自的特征（[完整清单](skills/qu-ai-wei/references/ai-patterns.md)）。
+
+- **不用 API Key 也能用**：AI 按清单逐句改写，事实和数字不动
+- **配了自然写 API Key**：自动调用自然写一键改写整篇，再按清单通读修补，长文和要过朱雀检测的稿子更稳
+
+装好之后，对 AI 说“把这段去一下AI味”“帮我降一下这篇论文的AIGC率”“这章小说读着太像AI了，改改”就会触发。
+
+**Claude Code 一键安装**（Skill 和 MCP 插件一起装）：
+
+```text
+/plugin install qu-ai-wei --marketplace Cunwo/ziranxie
+```
+
+老版本 Claude Code 分两步：`/plugin marketplace add Cunwo/ziranxie`，然后 `/plugin install qu-ai-wei@ziranxie`。
+
+**手动安装**（Claude Code、Codex 等支持 `SKILL.md` 的工具）：
+
+```bash
+git clone https://github.com/Cunwo/ziranxie.git
+cp -r ziranxie/skills/qu-ai-wei ~/.claude/skills/   # Claude Code
+cp -r ziranxie/skills/qu-ai-wei ~/.codex/skills/    # Codex
+```
+
+按 Skill 规则改写的示例（没有调用 API，信息和数字保持不变）：
+
+> **原文**：在当今快速发展的数字化时代，人工智能技术正以前所未有的速度深刻改变着我们的生活方式。首先，AI 极大地提升了工作效率，让许多重复性任务得以自动化完成。其次，它为内容创作提供了全新的可能性。值得注意的是，2025 年国内 AI 写作用户已超过 2.3 亿。总而言之，只有合理利用人工智能，才能真正实现人与技术的和谐共生。
+>
+> **改后**：人工智能正在改变我们的生活，而且变得很快。不少重复、机械的活儿，现在交给 AI 就能自动做完，效率高了一大截；写文章、做内容，也多了一个随叫随到的帮手。到 2025 年，国内用 AI 写作的人已经超过 2.3 亿。说到底，AI 得用对地方，人和技术才能处得好。
 
 ## 30 秒上手
 
@@ -230,6 +261,7 @@ console.log(quota.remaining)   // 剩余字数
 
 **ziranxie** is the official open-source client for [自然写 (Ziranxie)](https://zrx.plannote.cn/?from=github), a service that rewrites AI-generated **Chinese** text so it reads as human-written, while keeping meaning, facts, names and numbers intact.
 
+- **Skill** for Claude Code / Codex: `/plugin install qu-ai-wei --marketplace Cunwo/ziranxie`. Works without an API key
 - **CLI**: `npx ziranxie article.md -o auto`
 - **MCP server** for Claude, Cursor, Codex: `npx -y ziranxie mcp`, tools `humanize_text`, `humanize_file`, `get_quota`
 - **SDK**: `new Ziranxie({apiKey}).humanize(text)`. Zero dependencies, typed, auto-chunks long text, retries safely with idempotency keys

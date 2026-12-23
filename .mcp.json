@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ziranxie": {
+      "command": "npx",
+      "args": ["-y", "ziranxie", "mcp"]
+    }
+  }
+}

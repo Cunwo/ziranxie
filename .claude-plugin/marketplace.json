@@ -1,0 +1,15 @@
+{
+  "name": "ziranxie",
+  "owner": {"name": "自然写", "url": "https://zrx.plannote.cn/?from=plugin"},
+  "metadata": {"description": "自然写：中文去AI味工具", "version": "0.1.0"},
+  "plugins": [
+    {
+      "name": "qu-ai-wei",
+      "source": "./",
+      "description": "中文去AI味 / 去AIGC / 降AI率：小说、公众号、论文写作去除AI痕迹。Skill 规则改写 + 自然写 MCP 一键改写整篇。",
+      "version": "0.1.0",
+      "category": "writing",
+      "keywords": ["去AI味", "去AIGC", "降AI率", "朱雀检测", "humanizer", "chinese"]
+    }
+  ]
+}
