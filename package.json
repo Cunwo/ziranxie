@@ -59,5 +59,9 @@
   "bugs": {
     "url": "https://github.com/Cunwo/ziranxie/issues"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  }
 }

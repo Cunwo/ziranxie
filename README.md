@@ -26,7 +26,7 @@ ChatGPT、DeepSeek、豆包写出来的稿子，一眼就能看出是 AI：句�
 - 🤖 **用 Claude、Cursor、Codex 写作的人**：装上 MCP 插件，在对话里直接说“去一下 AI 味”
 - 🛠 **开发者**：把去 AI 味接进你自己的写作工具、发文流水线或 SaaS
 
-<p align="center"><img src="docs/site.png" width="760" alt="自然写网页版：中文去AI味、去AIGC在线工具"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Cunwo/ziranxie/main/docs/site.png" width="760" alt="自然写网页版：中文去AI味、去AIGC在线工具"></p>
 
 ## 适用场景
 
@@ -58,13 +58,13 @@ ChatGPT、DeepSeek、豆包写出来的稿子，一眼就能看出是 AI：句�
 
 用户实测：改写后的文章在腾讯朱雀 AI 检测中显示“人工创作特征显著”。
 
-<p align="center"><img src="docs/zhuque-result.png" width="260" alt="朱雀 AI 检测结果：人工特征 100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Cunwo/ziranxie/main/docs/zhuque-result.png" width="260" alt="朱雀 AI 检测结果：人工特征 100%"></p>
 
 > 检测结果因文本而异，自然写不保证任何检测工具的判定。改写后请自己通读校对。
 
 ## 去AI味 Skill：Claude Code / Codex 直接用
 
-仓库里带了一个 **去AI味 Skill**（[`skills/qu-ai-wei`](skills/qu-ai-wei/SKILL.md)），整理了中文 AI 味的常见写法和改法：套话开头、首先其次最后、排比三连、空泛拔高、万能结尾，以及小说、公众号、论文各自的特征（[完整清单](skills/qu-ai-wei/references/ai-patterns.md)）。
+仓库里带了一个 **去AI味 Skill**（[`skills/qu-ai-wei`](https://github.com/Cunwo/ziranxie/tree/main/skills/qu-ai-wei)），整理了中文 AI 味的常见写法和改法：套话开头、首先其次最后、排比三连、空泛拔高、万能结尾，以及小说、公众号、论文各自的特征（[完整清单](https://github.com/Cunwo/ziranxie/blob/main/skills/qu-ai-wei/references/ai-patterns.md)）。
 
 - **不用 API Key 也能用**：AI 按清单逐句改写，事实和数字不动
 - **配了自然写 API Key**：自动调用自然写一键改写整篇，再按清单通读修补，长文和要过朱雀检测的稿子更稳
